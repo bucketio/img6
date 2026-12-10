@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 462" width="100%" style="max-width:880px;display:block;margin:20px auto;font-family:-apple-system,BlinkMacSystemFont,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Microsoft YaHei&#39;,sans-serif;">
+  <rect width="880" height="462" rx="10" fill="#F8F6F1" />
+  
+  <text x="36" y="38" font-size="18" font-weight="700" fill="#24292F">工程知识的三层结构：区分“没写下来”与“写不下来”</text>
+  <text x="36" y="60" font-size="12.5" fill="#5A626A">水面之下并非全是不可言说的默会知识，运行暗数据与工程判断需要截然不同的技术与管理手段</text>
+
+  
+  
+  <polygon points="200,86 244,166 156,166" fill="#DCE5EC" stroke="#5C748A" stroke-width="1.5" />
+  <text x="200" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2C4257">显性结果</text>
+
+  
+  <polygon points="156,166 244,166 298,282 102,282" fill="#B9C9D6" stroke="#5C748A" stroke-width="1.5" />
+  <text x="200" y="212" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2D3A">运行暗数据</text>
+  <text x="200" y="233" text-anchor="middle" font-size="11.5" fill="#324658">可编码，但未文档化</text>
+  <text x="200" y="253" text-anchor="middle" font-size="11" fill="#465C6E">工序 · 异常恢复 · 资源路径</text>
+
+  
+  <polygon points="102,282 298,282 324,358 76,358" fill="#B05B40" stroke="#8F442D" stroke-width="1.5" />
+  <text x="200" y="316" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">工程判断型默会</text>
+  <text x="200" y="338" text-anchor="middle" font-size="11.5" fill="#F8EBE6">来自踩坑与权衡 · 最影响结果</text>
+
+  
+  <polygon points="76,358 324,358 344,424 56,424" fill="#2C4257" stroke="#1E2F40" stroke-width="1.5" />
+  <text x="200" y="388" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">组织文化与隐性共识</text>
+  <text x="200" y="408" text-anchor="middle" font-size="11" fill="#CBD6E0">真实风险容忍度 · 隐性拍板机制</text>
+
+  
+  <line x1="36" y1="166" x2="366" y2="166" stroke="#2C4257" stroke-width="2" stroke-dasharray="6,4" />
+  <rect x="36" y="144" width="96" height="18" rx="3" fill="#F8F6F1" />
+  <text x="40" y="157" font-size="11" font-weight="600" fill="#2C4257">水面（显性边界）</text>
+
+  
+  <line x1="226" y1="126" x2="398" y2="126" stroke="#8FA3B3" stroke-width="1.2" stroke-dasharray="4,3" />
+  <circle cx="226" cy="126" r="3" fill="#5C748A" />
+
+  <line x1="272" y1="224" x2="398" y2="224" stroke="#8FA3B3" stroke-width="1.2" stroke-dasharray="4,3" />
+  <circle cx="272" cy="224" r="3" fill="#5C748A" />
+
+  <line x1="311" y1="320" x2="398" y2="320" stroke="#B05B40" stroke-width="1.4" stroke-dasharray="4,3" />
+  <circle cx="311" cy="320" r="3.5" fill="#B05B40" />
+
+  <line x1="334" y1="391" x2="398" y2="391" stroke="#5C748A" stroke-width="1.2" stroke-dasharray="4,3" />
+  <circle cx="334" cy="391" r="3" fill="#2C4257" />
+
+  
+  
+  <rect x="400" y="90" width="444" height="68" rx="6" fill="#FFFFFF" stroke="#D8D3C8" stroke-width="1.2" />
+  <text x="416" y="114" font-size="13.5" font-weight="700" fill="#2C4257">1. 显性结果知识</text>
+  <rect x="708" y="99" width="122" height="20" rx="10" fill="#E9EFF4" />
+  <text x="769" y="113" text-anchor="middle" font-size="10.5" font-weight="600" fill="#465C6E">文档库 / RAG 即可</text>
+  <text x="416" y="136" font-size="11.5" fill="#5A626A">图纸、规范、手册、测试报告。公开语料与检索已足够覆盖，</text>
+  <text x="416" y="151" font-size="11.5" fill="#5A626A">在 AI 时代不再构成组织的核心竞争壁垒。</text>
+
+  
+  <rect x="400" y="172" width="444" height="98" rx="6" fill="#FFFFFF" stroke="#B9C9D6" stroke-width="1.2" />
+  <text x="416" y="196" font-size="13.5" font-weight="700" fill="#2C4257">2. 运行暗数据（易被误归为隐性知识）</text>
+  <rect x="700" y="181" width="130" height="20" rx="10" fill="#E3ECF2" />
+  <text x="765" y="195" text-anchor="middle" font-size="10.5" font-weight="600" fill="#2C4257">脚本 / 工具化 / 目录</text>
+  <text x="416" y="219" font-size="11.5" fill="#5A626A">典型内容：工具链调用顺序、软件崩溃恢复、工具能力边界清单、</text>
+  <text x="416" y="236" font-size="11.5" fill="#5A626A">license 审批与服务器排期找谁办。</text>
+  <text x="416" y="256" font-size="11.5" font-weight="600" fill="#324658">关键判断：并非不可编码，真正瓶颈在于缺乏低摩擦捕获与更新机制。</text>
+
+  
+  <rect x="400" y="282" width="444" height="76" rx="6" fill="#FAF0EC" stroke="#B05B40" stroke-width="1.6" />
+  <text x="416" y="306" font-size="13.5" font-weight="700" fill="#9A4A31">3. 工程判断力（AI 转型核心攻坚区）</text>
+  <rect x="692" y="291" width="138" height="20" rx="10" fill="#B05B40" />
+  <text x="761" y="305" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">门禁清单 + Agent Skill</text>
+  <text x="416" y="328" font-size="11.5" fill="#5C3A2E">器件选型禁忌、详细设计转电路逻辑。无法全量显性化，但可以</text>
+  <text x="416" y="345" font-size="11.5" fill="#5C3A2E">有损压缩为阻断式检查项与条件化 Skill，复杂边界保留人工兜底。</text>
+
+  
+  <rect x="400" y="368" width="444" height="58" rx="6" fill="#FFFFFF" stroke="#D8D3C8" stroke-width="1.2" />
+  <text x="416" y="391" font-size="13.5" font-weight="700" fill="#2C4257">4. 组织文化与共识（人类保留区）</text>
+  <rect x="708" y="376" width="122" height="20" rx="10" fill="#E9EFF4" />
+  <text x="769" y="390" text-anchor="middle" font-size="10.5" font-weight="600" fill="#2C4257">师徒 / 评审 / 复盘</text>
+  <text x="416" y="413" font-size="11.5" fill="#5A626A">随项目与人员动态演化，强行规则化会窒息组织弹性，应保护非正式交流。</text>
+</svg>
