@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="242" viewBox="0 0 760 242" role="img" aria-labelledby="title">
+  <title id="title">Longest-prefix match and next-hop delivery</title>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <style>
+    text { font: 17px 'Liberation Sans', Arial, sans-serif; fill: #181818; }
+    .line { fill: none; stroke: #222; stroke-width: 1.4; }
+    .arrow { marker-end: url(#arrow); }
+    .label { font-size: 14px; }
+    .strong { font-weight: 600; }
+  </style>
+  <rect width="760" height="242" fill="#fff"/>
+  <g text-anchor="middle">
+    <text x="117" y="97" class="label">Destination IP</text>
+    <text x="117" y="122" class="strong">10.1.2.3</text>
+    <text x="377" y="34" class="label">Matching routes</text>
+    <text x="377" y="83">0.0.0.0/0</text>
+    <text x="377" y="122">10.0.0.0/8</text>
+    <text x="377" y="162" class="strong">10.1.0.0/16</text>
+    <text x="637" y="141" class="label">Next-hop IP</text>
+    <text x="637" y="164" class="strong">192.168.1.1</text>
+    <text x="637" y="224" class="label">Resolve MAC via ARP</text>
+  </g>
+  <rect x="18" y="70" width="198" height="76" class="line"/>
+  <rect x="278" y="136" width="198" height="40" fill="#e9e9e9"/>
+  <rect x="278" y="56" width="198" height="120" class="line"/>
+  <path d="M278 96 H476 M278 136 H476" class="line"/>
+  <rect x="539" y="117" width="196" height="70" class="line"/>
+  <path d="M216 108 H276 M476 155 H537 M637 187 V204" class="line arrow"/>
+</svg>
