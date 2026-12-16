@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="920" height="440" fill="#ffffff"/>
+  <text x="460" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a2e">USB 全速 device 视角：三类包的字节构成</text>
+  <text x="460" y="56" text-anchor="middle" font-size="13" fill="#6b7280">device TX 只发 Handshake 与 DATA；Token 由主机发出、device 在 RX 侧校验 CRC5</text>
+
+  <g font-size="14" font-weight="700" fill="#374151">
+    <text x="20" y="112">Handshake</text>
+    <text x="20" y="192">DATA0 / DATA1</text>
+    <text x="20" y="272">Token</text>
+  </g>
+  <g font-size="11" fill="#9ca3af">
+    <text x="20" y="130">ACK / NAK / STALL</text>
+    <text x="20" y="210">含 ZLP</text>
+    <text x="20" y="290">IN / OUT / SETUP / SOF</text>
+  </g>
+
+  <!-- Handshake: device TX -->
+  <g>
+    <rect x="170" y="90" width="110" height="42" rx="6" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.6"/>
+    <text x="225" y="116" text-anchor="middle" font-size="13" font-weight="600" fill="#3730a3">PID (8)</text>
+    <text x="300" y="116" font-size="12" fill="#065f46">1 字节 · device TX · 无 payload、无 CRC</text>
+  </g>
+
+  <!-- DATA: device TX -->
+  <g>
+    <rect x="170" y="170" width="110" height="42" rx="6" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.6"/>
+    <text x="225" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#3730a3">PID (8)</text>
+    <rect x="288" y="170" width="180" height="42" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+    <text x="378" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#065f46">payload 0..N-1</text>
+    <rect x="476" y="170" width="110" height="42" rx="6" fill="#fff7ed" stroke="#f97316" stroke-width="1.6"/>
+    <text x="531" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#9a3412">CRC16 lo</text>
+    <rect x="594" y="170" width="110" height="42" rx="6" fill="#fff7ed" stroke="#f97316" stroke-width="1.6"/>
+    <text x="649" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#9a3412">CRC16 hi</text>
+    <text x="715" y="196" font-size="12" fill="#065f46">1+N+2 字节 · device TX</text>
+    <text x="290" y="228" font-size="11" fill="#6b7280">N=0 即零长度包（ZLP）：CRC16 = 0x0000，两个字节仍要发</text>
+  </g>
+
+  <!-- Token: host TX / device RX, greyed out -->
+  <g>
+    <rect x="170" y="250" width="110" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.6"/>
+    <text x="225" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#6b7280">PID (8)</text>
+    <rect x="288" y="250" width="150" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.6"/>
+    <text x="363" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#6b7280">field[7:0]</text>
+    <rect x="446" y="250" width="215" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.6"/>
+    <text x="553" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#6b7280">{CRC5, field[10:8]}</text>
+    <text x="675" y="276" font-size="12" fill="#6b7280">3 字节 · host 发 / device 收</text>
+    <text x="290" y="308" font-size="11" fill="#9ca3af">CRC5 覆盖 11 bit 字段，device 在 RX 方向校验；本 TX 模块不生成</text>
+  </g>
+
+  <line x1="20" y1="328" x2="900" y2="328" stroke="#e5e7eb" stroke-width="1"/>
+
+  <text x="20" y="362" font-size="14" font-weight="700" fill="#374151">PID 字节</text>
+  <rect x="170" y="340" width="120" height="40" rx="6" fill="#eef2ff" stroke="#818cf8" stroke-width="1.4"/>
+  <text x="230" y="365" text-anchor="middle" font-size="12" fill="#3730a3">pid[3:0] (bit0..3)</text>
+  <rect x="294" y="340" width="120" height="40" rx="6" fill="#eef2ff" stroke="#818cf8" stroke-width="1.4"/>
+  <text x="354" y="365" text-anchor="middle" font-size="12" fill="#3730a3">~pid[3:0] (bit4..7)</text>
+  <text x="430" y="358" font-size="12" fill="#4b5563">pid[1:0] 是包类型域：11 = data、10 = handshake、01 = token、00 = special</text>
+  <text x="430" y="376" font-size="12" fill="#4b5563">device TX 只需 11 与 10 两类；其余 PID 按"仅 PID"兜底</text>
+
+  <g transform="translate(20,400)">
+    <rect x="0" y="0" width="880" height="28" rx="6" fill="#f9fafb" stroke="#e5e7eb"/>
+    <text x="12" y="19" font-size="12" fill="#4b5563">每字节 LSB-first 上线；CRC16 低字节先发；tx_last 与最后一个字节同拍拉高</text>
+  </g>
+</svg>
