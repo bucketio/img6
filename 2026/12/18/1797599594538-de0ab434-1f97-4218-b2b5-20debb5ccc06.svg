@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="667" height="182" viewBox="0 0 667 182">
+<rect width="100%" height="100%" fill="white" rx="3"/>
+<g stroke="#151515" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M22 60L148 60" />
+<path d="M148 60H168.0M198.0 60H214.0M254.0 60H274" />
+<rect x="168.0" y="54.5" width="30" height="11"/>
+<path d="M214.0 60a5 5 0 0 1 10 0a5 5 0 0 1 10 0a5 5 0 0 1 10 0a5 5 0 0 1 10 0" />
+<path d="M22 166L274 166" />
+<path d="M93 60V88.0m0 50V166M78 100.0v-12h30v9M78 126.0v12h30v-9" />
+<rect x="73" y="100" width="10" height="26"/>
+<path d="M108 97.0a4 4 0 0 1 0 8a4 4 0 0 1 0 8a4 4 0 0 1 0 8a4 4 0 0 1 0 8" />
+<text x="211" y="43" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">R<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan> + jX<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<text x="25" y="119" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">U̇<tspan dy="4.5" font-size="13.32">N</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<text x="56" y="119" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">G<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<text x="145" y="119" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">−jB<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<path d="M274 60V89a6 6 0 0 1 0 12a6 6 0 0 1 0 12a6 6 0 0 1 0 12a6 6 0 0 1 0 12V166M311 60H297V89a6 6 0 0 0 0 12a6 6 0 0 0 0 12a6 6 0 0 0 0 12a6 6 0 0 0 0 12V166H311" />
+<path d="M335 106h22v-6l14 10-14 10v-6h-22z" />
+<path d="M399 60H457M487 60H552M598 60H642M423 60V116M416 107L423 116L430 107" />
+<rect x="457" y="54.5" width="30" height="11"/>
+<circle cx="566.32" cy="60" r="14" fill="none"/>
+<circle cx="583.68" cy="60" r="14" fill="none"/>
+<circle cx="399" cy="60" r="3.4" fill="white"/>
+<circle cx="642" cy="60" r="3.4" fill="white"/>
+<text x="483" y="20" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">ΔṠ<tspan dy="4.5" font-size="13.32">Tz</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<text x="483" y="44" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">R<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan> + jX<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<text x="575" y="34" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">k<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<text x="639" y="44" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">S<tspan dy="4.5" font-size="13.32">c</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<text x="423" y="139" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">ΔṠ<tspan dy="4.5" font-size="13.32">0</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<circle cx="22" cy="60" r="3.4" fill="white"/>
+<circle cx="22" cy="166" r="3.4" fill="white"/>
+<circle cx="311" cy="60" r="3.4" fill="white"/>
+<circle cx="311" cy="166" r="3.4" fill="white"/>
+</g>
+</svg>
