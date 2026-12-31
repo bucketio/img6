@@ -1,0 +1,61 @@
+<?xml version="1.0" standalone="no"?>
+<svg id="svg-bpf" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 490" width="100%">
+          <rect width="1100" height="490" fill="#ffffff" rx="12"/>
+          <text x="550" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family="system-ui, sans-serif">WeMesh 相对原生 Base 吞吐保留率 (%) vs 单请求内核 BPF 执行耗时 (µs)</text>
+          <text x="550" y="62" text-anchor="middle" font-size="13" fill="#64748b" font-family="system-ui, sans-serif">1 → 50 条路由规则及多维匹配下 BPF 耗时恒定 ~2.8 µs (2 Verdicts)；头改写触发报文伸缩为 ~38–41 µs (4 Verdicts)</text>
+          <rect x="340" y="76" width="14" height="14" rx="3" fill="#0284c7"/>
+          <text x="360" y="88" font-size="12.5" fill="#334155" font-weight="600" font-family="system-ui, sans-serif">相对 Base 吞吐保留率 (%)</text>
+          <circle cx="555" cy="83" r="5" fill="#ea580c"/><line x1="542" y1="83" x2="568" y2="83" stroke="#ea580c" stroke-width="2.8"/>
+          <text x="576" y="88" font-size="12.5" fill="#334155" font-weight="600" font-family="system-ui, sans-serif">单请求内核 BPF 开销 (µs)</text>
+          <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4">
+            <line x1="85" y1="410" x2="1015" y2="410" stroke="#94a3b8" stroke-dasharray="0"/>
+            <line x1="85" y1="354" x2="1015" y2="354"/><line x1="85" y1="298" x2="1015" y2="298"/>
+            <line x1="85" y1="242" x2="1015" y2="242"/><line x1="85" y1="186" x2="1015" y2="186"/>
+            <line x1="85" y1="130" x2="1015" y2="130"/>
+          </g>
+          <g font-size="12" fill="#0369a1" text-anchor="end" font-weight="600" font-family="system-ui, sans-serif">
+            <text x="75" y="414">0%</text><text x="75" y="358">20%</text><text x="75" y="302">40%</text>
+            <text x="75" y="246">60%</text><text x="75" y="190">80%</text><text x="75" y="134">100%</text>
+          </g>
+          <text x="24" y="270" text-anchor="middle" font-size="13" font-weight="700" fill="#0369a1" transform="rotate(-90 24,270)" font-family="system-ui, sans-serif">吞吐保留率 QPS Retention (%)</text>
+          <g font-size="12" fill="#c2410c" text-anchor="start" font-weight="600" font-family="system-ui, sans-serif">
+            <text x="1025" y="414">0 µs</text><text x="1025" y="358">10 µs</text><text x="1025" y="302">20 µs</text>
+            <text x="1025" y="246">30 µs</text><text x="1025" y="190">40 µs</text><text x="1025" y="134">50 µs</text>
+          </g>
+          <text x="1078" y="270" text-anchor="middle" font-size="13" font-weight="700" fill="#c2410c" transform="rotate(90 1078,270)" font-family="system-ui, sans-serif">内核 BPF 耗时 (µs)</text>
+          <g font-family="system-ui, sans-serif">
+            <rect x="117" y="170.3" width="56" height="239.7" rx="5" fill="#0284c7" fill-opacity="0.88"/><text x="145" y="161" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369a1">85.6%</text>
+            <rect x="232" y="146.5" width="56" height="263.5" rx="5" fill="#0284c7" fill-opacity="0.88"/><text x="260" y="137" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369a1">94.1%</text>
+            <rect x="347" y="148.5" width="56" height="261.5" rx="5" fill="#0284c7" fill-opacity="0.88"/><text x="375" y="139" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369a1">93.4%</text>
+            <rect x="462" y="146.2" width="56" height="263.8" rx="5" fill="#0284c7" fill-opacity="0.88"/><text x="490" y="137" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369a1">94.2%</text>
+            <rect x="577" y="246.2" width="56" height="163.8" rx="5" fill="#38bdf8" fill-opacity="0.85"/><text x="605" y="237" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369a1">58.5%</text>
+            <rect x="692" y="204.2" width="56" height="205.8" rx="5" fill="#0ea5e9" fill-opacity="0.85"/><text x="720" y="195" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369a1">73.5%</text>
+            <rect x="807" y="255.2" width="56" height="154.8" rx="5" fill="#38bdf8" fill-opacity="0.85"/><text x="835" y="246" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369a1">55.3%</text>
+            <rect x="922" y="194.7" width="56" height="215.3" rx="5" fill="#0ea5e9" fill-opacity="0.85"/><text x="950" y="185" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369a1">76.9%</text>
+          </g>
+          <polyline fill="none" stroke="#ea580c" stroke-width="3.2" points="145,392.6 260,394.4 375,394.3 490,394.1 605,194.7 720,304.6 835,179.1 950,296.5"/>
+          <g fill="#ffffff" stroke="#ea580c" stroke-width="3">
+            <circle cx="145" cy="392.6" r="5.5"/><circle cx="260" cy="394.4" r="5.5"/><circle cx="375" cy="394.3" r="5.5"/><circle cx="490" cy="394.1" r="5.5"/>
+            <circle cx="605" cy="194.7" r="5.5"/><circle cx="720" cy="304.6" r="5.5"/><circle cx="835" cy="179.1" r="5.5"/><circle cx="950" cy="296.5" r="5.5"/>
+          </g>
+          <g font-size="12" font-weight="700" fill="#fff" text-anchor="middle" font-family="system-ui, sans-serif">
+            <rect x="115" y="366" width="60" height="19" rx="4" fill="#ea580c"/><text x="145" y="380">3.11 µs</text>
+            <rect x="230" y="368" width="60" height="19" rx="4" fill="#ea580c"/><text x="260" y="382">2.78 µs</text>
+            <rect x="345" y="368" width="60" height="19" rx="4" fill="#ea580c"/><text x="375" y="382">2.81 µs</text>
+            <rect x="460" y="368" width="60" height="19" rx="4" fill="#ea580c"/><text x="490" y="382">2.83 µs</text>
+            <rect x="572" y="167" width="66" height="19" rx="4" fill="#c2410c"/><text x="605" y="181">38.45 µs</text>
+            <rect x="687" y="314" width="66" height="19" rx="4" fill="#c2410c"/><text x="720" y="328">18.82 µs</text>
+            <rect x="802" y="151" width="66" height="19" rx="4" fill="#c2410c"/><text x="835" y="165">41.24 µs</text>
+            <rect x="917" y="306" width="66" height="19" rx="4" fill="#c2410c"/><text x="950" y="320">20.27 µs</text>
+          </g>
+          <g font-size="12" fill="#1e293b" text-anchor="middle" font-weight="600" font-family="system-ui, sans-serif">
+            <text x="145" y="434">P1_SingleRoute</text><text x="145" y="452" font-size="11" fill="#64748b" font-weight="400">2 Verdicts</text>
+            <text x="260" y="434">P2_10Rules</text><text x="260" y="452" font-size="11" fill="#64748b" font-weight="400">2 Verdicts</text>
+            <text x="375" y="434">P3_50Rules</text><text x="375" y="452" font-size="11" fill="#64748b" font-weight="400">2 Verdicts</text>
+            <text x="490" y="434">P4_ComboMatch</text><text x="490" y="452" font-size="11" fill="#64748b" font-weight="400">2 Verdicts</text>
+            <text x="605" y="434">P5_HeaderRewrite</text><text x="605" y="452" font-size="11" fill="#64748b" font-weight="400">4 Verdicts</text>
+            <text x="720" y="434">P6_Weight90_10</text><text x="720" y="452" font-size="11" fill="#64748b" font-weight="400">2 Verdicts</text>
+            <text x="835" y="434">P7_FullCombo</text><text x="835" y="452" font-size="11" fill="#64748b" font-weight="400">4 Verdicts</text>
+            <text x="950" y="434">P8_TrafficSplit</text><text x="950" y="452" font-size="11" fill="#64748b" font-weight="400">2 Verdicts</text>
+          </g>
+        </svg>
